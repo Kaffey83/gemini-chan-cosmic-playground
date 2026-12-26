@@ -1,0 +1,62 @@
+{
+  "id": "gemini-chan-cozy-atelier",
+  "label": "Gemini-chan Starlight Slumber",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0f1c",
+    "foreground": "#e6e8f8",
+    "primary": "#8d84f8",
+    "primaryForeground": "#0b0c18",
+    "codeForeground": "#ccb8ff",
+    "sidebar": "#101122",
+    "card": "#15172cc4",
+    "homeGlow": "#8d84f82e",
+    "border": "#7c82c42b",
+    "cardBorder": "#9ea4e83d",
+    "link": "#8ab4f8",
+    "success": "#7dd3a8",
+    "warning": "#f3c969",
+    "error": "#f2849e",
+    "sidebarStrong": "#090a15",
+    "cardStrong": "#171a30",
+    "borderStrong": "#9ea4e859",
+    "cardBorderStrong": "#b8bef566"
+  },
+  "syntax": {
+    "comment": "#7d82a6",
+    "punctuation": "#9ca2c9",
+    "property": "#8ab4f8",
+    "deleted": "#f2849e",
+    "inserted": "#7dd3a8",
+    "tag": "#ee8eb8",
+    "constant": "#f3c969",
+    "number": "#f4b97c",
+    "string": "#c8b6ff",
+    "attrName": "#8ad2f0",
+    "builtin": "#a99cf9",
+    "operator": "#d89cf6",
+    "variable": "#e6e8f8",
+    "attrValue": "#e2b6f8",
+    "keyword": "#e88fc2",
+    "function": "#8aa6ff",
+    "className": "#f5d580",
+    "regex": "#7cd4d8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-starlight-slumber.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-cozy-atelier.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
